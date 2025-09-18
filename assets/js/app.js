@@ -24,7 +24,7 @@ faceMesh.onResults((results) => {
     detectMovements(landmarks);
 
     // Dibujar puntos de cara
-    ctx.fillStyle = 'black';
+    ctx.fillStyle = 'blue';
     for (const lm of landmarks) {
       ctx.beginPath();
       ctx.arc(lm.x * canvas.width, lm.y * canvas.height, 1, 0, 2 * Math.PI);
